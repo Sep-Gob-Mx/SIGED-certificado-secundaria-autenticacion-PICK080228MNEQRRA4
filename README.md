@@ -1,0 +1,2 @@
+# SIGED-certificado-secundaria-autenticacion-PICK080228MNEQRRA4
+PICK080228MNEQRRA4
